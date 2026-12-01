@@ -34,6 +34,16 @@ END:VEVENT
 
 BEGIN:VEVENT
 
+SUMMARY:JetBrains Tech Quiz
+DESCRIPTION:HackSoc will be participating in the JetBrains Student Tech Quiz with over 2000 participants across the UK. Come join us for this amazing quiz by the creators of your favorite IDE at 5:00pm in LT2, Exchange Building. Please make sure to register your team of up to four people here from the link in our discord server. Free pizza will be provided and there will be merch prizes for the winners. A huge thank you to Sophie Stone and JetBrains for giving us this opportunity. \nMore details can be found at http://hacksocnotts.co.uk/events/2026-12-02-jetbrains-tech-quiz/
+DTSTART;TZID=Europe/London:20261202T170000
+DTEND;TZID=Europe/London:20261202T190000
+
+
+END:VEVENT
+
+BEGIN:VEVENT
+
 SUMMARY:Programming Café
 DESCRIPTION:Programming Café is our casual, bi-weekly lunchtime social at Spokes Café! We grab a table, some drinks and some food, and work on whatever programming we’re burdened with at the current moment! Come with side projects, coursework or just yourself! \nMore details can be found at http://hacksocnotts.co.uk/events/2026-12-02-programming-caf%C3%A9/
 DTSTART;TZID=Europe/London:20261202T130000
